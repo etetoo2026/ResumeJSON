@@ -1,0 +1,45 @@
+{
+  "basics": {
+    "name": "Hassan",
+    "label": "Software Developer",
+    "email": "hassanaltop100@gmail.com",
+    "phone": "+1 (555) 123-4567",
+    "website": "https://github.com/etetoo2026",
+    "summary": "Software developer specializing in game servers, networking, and full-stack development.",
+    "location": { "city": "Your City", "countryCode": "US" }
+  },
+  "work": [
+    {
+      "company": "Your Company",
+      "position": "Software Developer",
+      "startDate": "2022-01",
+      "endDate": "Present",
+      "highlights": [
+        "Built high-performance TCP game server handling 10k concurrent connections",
+        "Reduced packet processing latency by 40% via SAEA-based async I/O"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Your University",
+      "area": "Computer Science",
+      "studyType": "Bachelor",
+      "startDate": "2018-09",
+      "endDate": "2022-06"
+    }
+  ],
+  "skills": [
+    { "name": "C#", "level": "Expert" },
+    { "name": "Python", "level": "Advanced" },
+    { "name": "TypeScript", "level": "Advanced" },
+    { "name": "C/C++", "level": "Intermediate" }
+  ],
+  "projects": [
+    {
+      "name": "GameServerKit",
+      "description": "Reusable C# TCP game server framework",
+      "url": "https://github.com/etetoo2026/GameServerKit"
+    }
+  ]
+}
