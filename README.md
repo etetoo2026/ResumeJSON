@@ -7,7 +7,7 @@ You maintain your resume as a `resume.json` file (following the [JSON Resume](ht
 
 ## Quick Start
 ```bash
-git clone https://github.com/yourusername/ResumeJSON
+git clone https://github.com/MrHassan2027/ResumeJSON
 cd ResumeJSON
 npm install
 cp resume.example.json resume.json   # fill in your details
